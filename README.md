@@ -185,6 +185,8 @@ El dominio usado debe tener DNS configurados . Los dominios nuevos tienen menos 
 
 https://support.google.com/mail/answer/29436?hl=es
 
+https://dmarcian.com/dmarc-tools/
+
 ### 10.- Temporal email para pruebas
 
 https://temp-mail.org/es/ 
